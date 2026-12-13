@@ -550,3 +550,4 @@ time_utc,room,temperature,unit,humidity
 2026-12-13T09:00:15Z,Living Room,19.0,C,39.0
 2026-12-13T10:00:14Z,Living Room,18.0,C,39.0
 2026-12-13T11:00:13Z,Living Room,17.8,C,39.0
+2026-12-13T12:00:13Z,Living Room,17.6,C,42.0
